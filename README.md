@@ -17,6 +17,9 @@ Thus, in this reposistory you can find the M5Stack Atom S3 code (hopefully well 
 ## Libraries update
 - This code was designed to work both with PlatformIO and Arduino. Therefore, the only library in the supposed folder is the ArduinoJson one because doesn't come embedded on the espressif esp32 board manager, accessiible through Arduino Board Manager. If you get include related errors, update the library and/or the include path of your IDE (PlatformIO or Arduino)
 
+## Developed by
+- Delmont Maria, Shiker Verma, Mo
+
 
 
 
